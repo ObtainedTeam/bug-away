@@ -2,7 +2,8 @@ import { useState, useEffect } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Nav from './components/Nav';
 import Footer from './components/Footer';
-import Cart from './components/Cart';
+import Cart, { CartContext } from './components/Cart';
+import { products } from './data';
 import ExitPopup from './components/ExitPopup';
 import NewsletterPopup from './components/NewsletterPopup';
 import ScrollToTop from './components/ScrollToTop';
@@ -29,8 +30,18 @@ export function AppShell() {
   // Elk onderdeel kan de winkelmand openen met window.dispatchEvent(new Event('ba:cart-open')).
   useEffect(() => {
     const open = () => setCartOpen(true);
+    // De chatagent (obtained-chat widget) kan producten in de mand leggen.
+    const fromChat = (e) => {
+      const d = e.detail || {};
+      const p = products.find((x) => x.id === d.id);
+      if (!p) return;
+      if (p.sizes) CartContext.add(p, d.size || p.sizes[0], d.color || p.colors[0], 1);
+      else CartContext.add(p, null, null, 1);
+      setCartOpen(true);
+    };
     window.addEventListener('ba:cart-open', open);
-    return () => window.removeEventListener('ba:cart-open', open);
+    window.addEventListener('chat:add-to-cart', fromChat);
+    return () => { window.removeEventListener('ba:cart-open', open); window.removeEventListener('chat:add-to-cart', fromChat); };
   }, []);
 
   return (
