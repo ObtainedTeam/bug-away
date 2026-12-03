@@ -43,6 +43,21 @@ export const CartContext = {
   },
 };
 
+// Momentopname voor de klantchat: het team ziet in het dashboard wat er in de winkelwagen zit.
+if (typeof window !== 'undefined') {
+  window.__chatCart = () => {
+    const region = window.__shopRegion || 'US';
+    const money = (n) => `${formatPrice(n)}${region === 'US' ? '' : ` ${region === 'CA' ? 'CAD' : 'AUD'}`}`;
+    let total = 0;
+    const items = CartContext.items.map(i => {
+      const line = getPrice(i.product, region) * i.quantity;
+      total += line;
+      return { name: i.product.name, variant: [i.size, i.color].filter(Boolean).join(' · '), qty: i.quantity, price: money(line) };
+    });
+    return { items, total: items.length ? money(total) : null };
+  };
+}
+
 export default function Cart({ isOpen, onClose }) {
   const isMobile = useIsMobile();
   const { symbol, region } = useCurrency();

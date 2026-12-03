@@ -41,6 +41,8 @@ export function CurrencyProvider({ children }) {
   const [, setTick] = useState(0);
 
   useEffect(() => { setRegionState(detect()); }, []);
+  // Voor de klantchat (winkelwagen in het dashboard in de juiste valuta).
+  useEffect(() => { window.__shopRegion = region; }, [region]);
 
   useEffect(() => {
     if (region !== "CA" || Object.keys(LIVE).length) return undefined;
