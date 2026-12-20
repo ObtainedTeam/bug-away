@@ -3,21 +3,21 @@
 // Harde cijfers onder de koopsectie.
 export const SPECS = [
   ['< 0.6 mm', 'mesh openings, finer than a no-see-um'],
-  ['< 80 g', 'for the full set, jacket plus pants'],
+  ['200 g', 'for the full set, jacket plus pants'],
   ['0', 'insecticides: no DEET, no permethrin'],
   ['30 days', 'money-back guarantee and returns'],
 ];
 
 // Bewijsbeelden met onderschrift (naast de video).
 export const PROOF = [
-  { img: '/images/proof-ticks.jpg', cap: 'Tick stopped on the outside of the mesh', pos: 'center' },
-  { img: '/images/proof-mosquito.jpg', cap: 'A mosquito can\'t get its mouth through', pos: 'center' },
-  { img: '/images/pants-detail-feet-grass.jpg', cap: 'Sewn-in foot cover: no gap at the ankle', pos: 'center' },
+  { img: '/images/macro-tick.jpg', cap: 'Tick stopped on the outside of the mesh', pos: 'center' },
+  { img: '/images/macro-mosquito.jpg', cap: 'A mosquito can\'t get its mouth through', pos: 'center' },
+  { img: '/images/scene-feet-trail.jpg', cap: 'Sewn-in foot cover: no gap at the ankle', pos: 'center' },
 ];
 
 // Bezwaren wegnemen. Antwoorden komen overeen met data.js en het retourbeleid.
 export const PDP_FAQ = [
-  ['Won\'t I overheat in an extra layer?', 'It is mesh, so air moves straight through it. The full set weighs under 80 grams and you can wear it over a t-shirt on a warm day.'],
+  ['Won\'t I overheat in an extra layer?', 'It is mesh, so air moves straight through it. The full set weighs about 200 grams and you can wear it over a t-shirt on a warm day.'],
   ['Does it really stop ticks?', 'Yes. The openings are smaller than 0.6 mm. An adult deer tick is roughly 1 to 3 mm and cannot get through or bite through the weave. Keep the mesh loose over your clothes, so nothing presses it against your skin.'],
   ['What about mosquitoes and black flies?', 'The mesh is no-see-um grade, so mosquitoes, black flies, gnats and no-see-ums stay on the outside too.'],
   ['How does it fit over my clothes?', 'Bug Away is an over-garment. Wear it over your hiking, fishing or garden clothes. If you are between two sizes, size up.'],

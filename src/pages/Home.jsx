@@ -184,7 +184,7 @@ function Urgency() {
           </div>
         </div>
         <div style={{ position: 'relative', minHeight: 300 }}>
-          <img {...pic('/images/Couple _ camping.png', '(max-width: 767px) 100vw, 600px')} alt="A couple camping in Bug Away mesh sets" loading="lazy" decoding="async" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 30%' }} />
+          <img {...pic('/images/scene-couple-camp.jpg', '(max-width: 767px) 100vw, 600px')} alt="A couple at a lakeside campsite in Bug Away mesh sets" loading="lazy" decoding="async" style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: '46% center' }} />
           <span style={{ ...CHIP, position: 'absolute', top: 16, left: 16, background: c.white, color: c.forest, fontSize: 13 }}>Buy 3 sets, get the 4th free</span>
         </div>
       </Reveal>

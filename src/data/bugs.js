@@ -15,7 +15,7 @@ export const PROTECTS = {
 
 export const BUGS = [
   {
-    key: 'ticks', label: 'Ticks', short: 'Stop them before they climb', img: '/images/proof-ticks.jpg',
+    key: 'ticks', label: 'Ticks', short: 'Stop them before they climb', img: '/images/macro-tick.jpg',
     h1: 'Protection from ticks',
     lede: 'Ticks wait in grass and low brush and climb onto whatever brushes past. Bug Away keeps them on the outside, without a drop of insecticide.',
     facts: [
@@ -28,7 +28,7 @@ export const BUGS = [
     metaDescription: 'Ticks climb on from grass and brush. Bug Away mesh keeps them on the outside, sealed at the hood and ankle, with no permethrin or DEET.',
   },
   {
-    key: 'mosquitoes', label: 'Mosquitoes', short: 'No bites through the mesh', img: '/images/proof-mosquito.jpg',
+    key: 'mosquitoes', label: 'Mosquitoes', short: 'No bites through the mesh', img: '/images/macro-mosquito.jpg',
     h1: 'Protection from mosquitoes',
     lede: 'Mosquitoes find you near water, in the shade and at dusk. A loose layer of fine mesh keeps them off your skin without spraying anything.',
     facts: [
@@ -41,7 +41,7 @@ export const BUGS = [
     metaDescription: 'Fine mesh that keeps mosquitoes off your skin at dusk, by the water and around camp. No DEET, nothing to reapply.',
   },
   {
-    key: 'no-see-ums', label: 'No-see-ums', short: 'Small enough for the tiniest biters', img: '/images/detail-collage-white.jpg',
+    key: 'no-see-ums', label: 'No-see-ums', short: 'Small enough for the tiniest biters', img: '/images/macro-no-see-ums.jpg',
     h1: 'Protection from no-see-ums',
     lede: 'No-see-ums are biting midges so small they slip through ordinary insect netting. Bug Away is made from no-see-um-grade mesh for exactly that reason.',
     facts: [
@@ -54,7 +54,7 @@ export const BUGS = [
     metaDescription: 'Biting midges slip through ordinary netting. Bug Away uses no-see-um-grade mesh with openings under 0.6 mm.',
   },
   {
-    key: 'black-flies', label: 'Black flies', short: 'Nowhere to crawl in', img: '/images/MAle _ Black Mesh _ Fly fishing.png',
+    key: 'black-flies', label: 'Black flies', short: 'Nowhere to crawl in', img: '/images/macro-biting-fly.jpg',
     h1: 'Protection from black flies',
     lede: 'Black flies swarm near running water in spring and early summer and crawl into every gap they can find. Bug Away leaves them none.',
     facts: [

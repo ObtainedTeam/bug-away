@@ -6,7 +6,7 @@ import { subscribe } from "../brevo";
 const CATS = ["ALL", "EDUCATION", "HEALTH", "OUTDOORS", "PETS", "FAMILY"];
 
 // Artikelen zonder hero image krijgen deze. BLG levert er meestal wel een.
-const FALLBACK_IMG = "/images/proof-ticks.jpg";
+const FALLBACK_IMG = "/images/macro-tick-wide.jpg";
 
 export default function Blog() {
   const isMobile = useIsMobile();

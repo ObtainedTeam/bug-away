@@ -462,6 +462,60 @@ export const IMAGES = {
 960
 ]
 ],
+"/images/duo-camp.jpg": [
+"duo-camp",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/duo-fish.jpg": [
+"duo-fish",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/duo-hike.jpg": [
+"duo-hike",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/duo-travel.jpg": [
+"duo-travel",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/family-01-trail.jpg": [
+"family-01-trail",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/family-02-lake.jpg": [
+"family-02-lake",
+1600,
+2000,
+[
+480,
+960
+]
+],
 "/images/how-it-works-infographic.png": [
 "how-it-works-infographic",
 1600,
@@ -640,6 +694,312 @@ export const IMAGES = {
 480
 ]
 ],
+"/images/macro-biting-fly.jpg": [
+"macro-biting-fly",
+1600,
+1600,
+[
+480,
+960
+]
+],
+"/images/macro-mosquito-wide.jpg": [
+"macro-mosquito-wide",
+1600,
+900,
+[
+480,
+960
+]
+],
+"/images/macro-mosquito.jpg": [
+"macro-mosquito",
+1600,
+1600,
+[
+480,
+960
+]
+],
+"/images/macro-no-see-ums-wide.jpg": [
+"macro-no-see-ums-wide",
+1600,
+900,
+[
+480,
+960
+]
+],
+"/images/macro-no-see-ums.jpg": [
+"macro-no-see-ums",
+1600,
+1600,
+[
+480,
+960
+]
+],
+"/images/macro-tick-wide.jpg": [
+"macro-tick-wide",
+1600,
+900,
+[
+480,
+960
+]
+],
+"/images/macro-tick.jpg": [
+"macro-tick",
+1600,
+1600,
+[
+480,
+960
+]
+],
+"/images/outdoor-full-set-men-00-card.jpg": [
+"outdoor-full-set-men-00-card",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-full-set-men-01-hero.jpg": [
+"outdoor-full-set-men-01-hero",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-full-set-men-11-tent.jpg": [
+"outdoor-full-set-men-11-tent",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-full-set-men-12-rake.jpg": [
+"outdoor-full-set-men-12-rake",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-full-set-women-00-card.jpg": [
+"outdoor-full-set-women-00-card",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-full-set-women-01-hero.jpg": [
+"outdoor-full-set-women-01-hero",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-full-set-women-11-view.jpg": [
+"outdoor-full-set-women-11-view",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-full-set-women-12-tomato.jpg": [
+"outdoor-full-set-women-12-tomato",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-jacket-men-00-card.jpg": [
+"outdoor-jacket-men-00-card",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-jacket-men-01-hero.jpg": [
+"outdoor-jacket-men-01-hero",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-jacket-men-11-trail.jpg": [
+"outdoor-jacket-men-11-trail",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-jacket-men-12-canoe.jpg": [
+"outdoor-jacket-men-12-canoe",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-jacket-women-00-card.jpg": [
+"outdoor-jacket-women-00-card",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-jacket-women-01-hero.jpg": [
+"outdoor-jacket-women-01-hero",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-jacket-women-11-dock.jpg": [
+"outdoor-jacket-women-11-dock",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-jacket-women-12-berries.jpg": [
+"outdoor-jacket-women-12-berries",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-kids-set-00-card-backyard.jpg": [
+"outdoor-kids-set-00-card-backyard",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-kids-set-01-hero-trail.jpg": [
+"outdoor-kids-set-01-hero-trail",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-kids-set-11-dock.jpg": [
+"outdoor-kids-set-11-dock",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-pants-men-00-card.jpg": [
+"outdoor-pants-men-00-card",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-pants-men-01-hero.jpg": [
+"outdoor-pants-men-01-hero",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-pants-men-11-river.jpg": [
+"outdoor-pants-men-11-river",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-pants-men-12-hose.jpg": [
+"outdoor-pants-men-12-hose",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-pants-women-00-card.jpg": [
+"outdoor-pants-women-00-card",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-pants-women-01-hero.jpg": [
+"outdoor-pants-women-01-hero",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-pants-women-11-ferns.jpg": [
+"outdoor-pants-women-11-ferns",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/outdoor-pants-women-12-porch.jpg": [
+"outdoor-pants-women-12-porch",
+1600,
+2000,
+[
+480,
+960
+]
+],
 "/images/pants-detail-feet-grass.jpg": [
 "pants-detail-feet-grass",
 1600,
@@ -790,6 +1150,60 @@ export const IMAGES = {
 480
 ]
 ],
+"/images/scene-couple-camp.jpg": [
+"scene-couple-camp",
+1600,
+1067,
+[
+480,
+960
+]
+],
+"/images/scene-family-backyard.jpg": [
+"scene-family-backyard",
+1600,
+1067,
+[
+480,
+960
+]
+],
+"/images/scene-feet-trail.jpg": [
+"scene-feet-trail",
+1600,
+1067,
+[
+480,
+960
+]
+],
+"/images/scene-man-river.jpg": [
+"scene-man-river",
+1600,
+1067,
+[
+480,
+960
+]
+],
+"/images/scene-mesh-detail.jpg": [
+"scene-mesh-detail",
+1600,
+1067,
+[
+480,
+960
+]
+],
+"/images/scene-woman-meadow.jpg": [
+"scene-woman-meadow",
+1600,
+1067,
+[
+480,
+960
+]
+],
 "/images/size-guide-chart.png": [
 "size-guide-chart",
 920,
@@ -882,6 +1296,105 @@ export const IMAGES = {
 960
 ]
 ],
+"/images/studio-full-set-men-02-front.jpg": [
+"studio-full-set-men-02-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/studio-full-set-women-02-front.jpg": [
+"studio-full-set-women-02-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/studio-full-set-women-05-hood.jpg": [
+"studio-full-set-women-05-hood",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/studio-jacket-men-02-front.jpg": [
+"studio-jacket-men-02-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/studio-jacket-men-06-cuff.jpg": [
+"studio-jacket-men-06-cuff",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/studio-jacket-women-02-front.jpg": [
+"studio-jacket-women-02-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/studio-jacket-women-03-side.jpg": [
+"studio-jacket-women-03-side",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/studio-jacket-women-05-hood.jpg": [
+"studio-jacket-women-05-hood",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/studio-kids-set-02-flat-front.jpg": [
+"studio-kids-set-02-flat-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/studio-pants-men-02-front.jpg": [
+"studio-pants-men-02-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/studio-pants-women-02-front.jpg": [
+"studio-pants-women-02-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
 "/images/tick-kit-contents.jpg": [
 "tick-kit-contents",
 800,
@@ -905,6 +1418,654 @@ export const IMAGES = {
 800,
 [
 480
+]
+],
+"/images/tile-bundles.jpg": [
+"tile-bundles",
+1600,
+1200,
+[
+480,
+960
+]
+],
+"/images/tile-kids.jpg": [
+"tile-kids",
+1600,
+1200,
+[
+480,
+960
+]
+],
+"/images/tile-men.jpg": [
+"tile-men",
+1600,
+1200,
+[
+480,
+960
+]
+],
+"/images/tile-women.jpg": [
+"tile-women",
+1600,
+1200,
+[
+480,
+960
+]
+],
+"/images/usp-family-01-trail.jpg": [
+"usp-family-01-trail",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-family-02-lake.jpg": [
+"usp-family-02-lake",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-family-03-garden.jpg": [
+"usp-family-03-garden",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-family-04-dock.jpg": [
+"usp-family-04-dock",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-men-02-front.jpg": [
+"usp-full-set-men-02-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-men-03-side.jpg": [
+"usp-full-set-men-03-side",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-men-04-back.jpg": [
+"usp-full-set-men-04-back",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-men-05-hood.jpg": [
+"usp-full-set-men-05-hood",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-men-06-foot.jpg": [
+"usp-full-set-men-06-foot",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-men-07-pouch.jpg": [
+"usp-full-set-men-07-pouch",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-men-08-black-front.jpg": [
+"usp-full-set-men-08-black-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-men-09-black-back.jpg": [
+"usp-full-set-men-09-black-back",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-men-10-smile.jpg": [
+"usp-full-set-men-10-smile",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-women-02-front.jpg": [
+"usp-full-set-women-02-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-women-03-side.jpg": [
+"usp-full-set-women-03-side",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-women-04-back.jpg": [
+"usp-full-set-women-04-back",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-women-05-hood.jpg": [
+"usp-full-set-women-05-hood",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-women-06-foot.jpg": [
+"usp-full-set-women-06-foot",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-women-07-pouch.jpg": [
+"usp-full-set-women-07-pouch",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-women-08-black-front.jpg": [
+"usp-full-set-women-08-black-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-women-09-black-back.jpg": [
+"usp-full-set-women-09-black-back",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-full-set-women-10-smile.jpg": [
+"usp-full-set-women-10-smile",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-men-02-front.jpg": [
+"usp-jacket-men-02-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-men-03-side.jpg": [
+"usp-jacket-men-03-side",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-men-04-back.jpg": [
+"usp-jacket-men-04-back",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-men-05-hood.jpg": [
+"usp-jacket-men-05-hood",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-men-06-cuff.jpg": [
+"usp-jacket-men-06-cuff",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-men-07-pouch.jpg": [
+"usp-jacket-men-07-pouch",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-men-08-black-front.jpg": [
+"usp-jacket-men-08-black-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-men-09-black-back.jpg": [
+"usp-jacket-men-09-black-back",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-men-10-smile.jpg": [
+"usp-jacket-men-10-smile",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-women-02-front.jpg": [
+"usp-jacket-women-02-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-women-03-side.jpg": [
+"usp-jacket-women-03-side",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-women-04-back.jpg": [
+"usp-jacket-women-04-back",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-women-05-hood.jpg": [
+"usp-jacket-women-05-hood",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-women-06-cuff.jpg": [
+"usp-jacket-women-06-cuff",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-women-07-pouch.jpg": [
+"usp-jacket-women-07-pouch",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-women-08-black-front.jpg": [
+"usp-jacket-women-08-black-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-women-09-black-back.jpg": [
+"usp-jacket-women-09-black-back",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-jacket-women-10-smile.jpg": [
+"usp-jacket-women-10-smile",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-kids-set-02-flat-front.jpg": [
+"usp-kids-set-02-flat-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-kids-set-03-flat-jacket.jpg": [
+"usp-kids-set-03-flat-jacket",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-kids-set-04-flat-back.jpg": [
+"usp-kids-set-04-flat-back",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-kids-set-05-hood-detail.jpg": [
+"usp-kids-set-05-hood-detail",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-kids-set-06-foot-detail.jpg": [
+"usp-kids-set-06-foot-detail",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-kids-set-07-pouch.jpg": [
+"usp-kids-set-07-pouch",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-kids-set-08-black-flat-front.jpg": [
+"usp-kids-set-08-black-flat-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-macro-mosquito.jpg": [
+"usp-macro-mosquito",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-macro-no-see-ums.jpg": [
+"usp-macro-no-see-ums",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-macro-tick.jpg": [
+"usp-macro-tick",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-outdoor-kids-set-11-dock.jpg": [
+"usp-outdoor-kids-set-11-dock",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-outdoor-kids-set-12-raspberries.jpg": [
+"usp-outdoor-kids-set-12-raspberries",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-men-02-front.jpg": [
+"usp-pants-men-02-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-men-03-side.jpg": [
+"usp-pants-men-03-side",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-men-04-back.jpg": [
+"usp-pants-men-04-back",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-men-05-walk.jpg": [
+"usp-pants-men-05-walk",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-men-07-pouch.jpg": [
+"usp-pants-men-07-pouch",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-men-08-black-front.jpg": [
+"usp-pants-men-08-black-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-men-09-black-back.jpg": [
+"usp-pants-men-09-black-back",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-men-10-smile.jpg": [
+"usp-pants-men-10-smile",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-women-02-front.jpg": [
+"usp-pants-women-02-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-women-03-side.jpg": [
+"usp-pants-women-03-side",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-women-04-back.jpg": [
+"usp-pants-women-04-back",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-women-05-walk.jpg": [
+"usp-pants-women-05-walk",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-women-07-pouch.jpg": [
+"usp-pants-women-07-pouch",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-women-08-black-front.jpg": [
+"usp-pants-women-08-black-front",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-women-09-black-back.jpg": [
+"usp-pants-women-09-black-back",
+1600,
+2000,
+[
+480,
+960
+]
+],
+"/images/usp-pants-women-10-smile.jpg": [
+"usp-pants-women-10-smile",
+1600,
+2000,
+[
+480,
+960
 ]
 ]
 };

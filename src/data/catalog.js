@@ -7,27 +7,28 @@ import { products } from '../data';
 
 export const productById = (id) => products.find((p) => p.id === id);
 
-// Kaartfoto per product: rustige studiofoto op lichte achtergrond.
-// Lifestylefoto: voor tegels en hover. Pas hier aan, nergens anders.
+// Kaartfoto per product: buitenfoto met alleen de persoon van dat product.
+// Hover: studio-vooraanzicht zonder bubbel. Pas hier aan, nergens anders.
 export const CARD_IMG = {
-  'ba-combo-men': '/images/Male _ White mesh _ front 1_1.jpg',
-  'ba-combo-women': '/images/Female _ White Mesh _ Front 1_1.jpg',
-  'ba-kids-set': '/images/Family .png',
-  'ba-jacket-men': '/images/Male _ White mesh _ torso close up front 1_1.jpg',
-  'ba-jacket-women': '/images/Female _ white mesh _ smiling torso 1_1.jpg',
-  'ba-pants-men': '/images/Male _ White mesh _ pants 1_1.jpg',
-  'ba-pants-women': '/images/Female _ White mesh _ Pants 1_1.jpg',
+  'ba-combo-men': '/images/outdoor-full-set-men-00-card.jpg',
+  'ba-combo-women': '/images/outdoor-full-set-women-00-card.jpg',
+  'ba-kids-set': '/images/outdoor-kids-set-00-card-backyard.jpg',
+  'ba-jacket-men': '/images/outdoor-jacket-men-00-card.jpg',
+  'ba-jacket-women': '/images/outdoor-jacket-women-00-card.jpg',
+  'ba-pants-men': '/images/outdoor-pants-men-00-card.jpg',
+  'ba-pants-women': '/images/outdoor-pants-women-00-card.jpg',
   'ba-tick-kit': '/images/tick-kit-hero.jpg',
   'ba-storage-pouch': '/images/storage-pouch-hero.jpg',
   'ba-repellent-spray': '/images/repellent-lifestyle-spray.jpg',
 };
 export const HOVER_IMG = {
-  'ba-combo-men': '/images/Male _ Black mesh _ full suit front 1_1.jpg',
-  'ba-combo-women': '/images/Female _ black mesh _ Full 1_1.jpg',
-  'ba-jacket-men': '/images/Male _ Black Mesh _ Hoodie on 1_1.jpg',
-  'ba-jacket-women': '/images/Female _ black mesh _ hoodie on front 1_1.jpg',
-  'ba-pants-men': '/images/Male _ black mesh _ pants fronts full body 1_1.jpg',
-  'ba-pants-women': '/images/Female _ white mesh _ pants smiling 1_1.jpg',
+  'ba-combo-men': '/images/studio-full-set-men-02-front.jpg',
+  'ba-combo-women': '/images/studio-full-set-women-02-front.jpg',
+  'ba-kids-set': '/images/studio-kids-set-02-flat-front.jpg',
+  'ba-jacket-men': '/images/studio-jacket-men-02-front.jpg',
+  'ba-jacket-women': '/images/studio-jacket-women-02-front.jpg',
+  'ba-pants-men': '/images/studio-pants-men-02-front.jpg',
+  'ba-pants-women': '/images/studio-pants-women-02-front.jpg',
 };
 
 // Korte naam en één regel voordeel voor kaarten en menu.
@@ -50,19 +51,19 @@ export const CATS = [
   { key: 'pants', label: 'Pants', intro: 'Mesh pants with a sewn-in foot cover, so nothing gets in at the ankle.', ids: ['ba-pants-men', 'ba-pants-women'] },
   { key: 'kids', label: 'Kids', intro: 'The full set in kids sizes 4 to 12, with a safe elastic hood trim.', ids: ['ba-kids-set'], hideInShopMenu: true },
   { key: 'accessories', label: 'Accessories', intro: 'The small things that finish your protection on the trail and at home.', ids: ['ba-tick-kit', 'ba-storage-pouch', 'ba-repellent-spray'] },
-  { key: 'hoodie-shirts', label: 'Mosquito Shirt with Hood', soon: { img: '/images/Female _ White mesh _ hoodie on 1_1.jpg', text: 'A lightweight mesh shirt with a hood for warm days with mosquitoes around.' } },
-  { key: 'scarf-shirts', label: 'Mosquito Shirt with Scarf', soon: { img: '/images/Female _ White mesh _ hoodie on 1_1.jpg', text: 'A mesh shirt with a neck scarf that covers the gap at your collar.' } },
-  { key: 'gloves', label: 'Gloves', soon: { img: '/images/detail-zipper.jpg', text: 'Sheer mesh gloves for hands that stay out of the sleeves.' } },
-  { key: 'masks', label: 'Face Masks', soon: { img: '/images/detail-collage-white.jpg', text: 'A mesh face cover for the worst black-fly days.' } },
+  { key: 'hoodie-shirts', label: 'Mosquito Shirt with Hood', soon: { img: '/images/studio-jacket-women-05-hood.jpg', text: 'A lightweight mesh shirt with a hood for warm days with mosquitoes around.' } },
+  { key: 'scarf-shirts', label: 'Mosquito Shirt with Scarf', soon: { img: '/images/studio-jacket-women-03-side.jpg', text: 'A mesh shirt with a neck scarf that covers the gap at your collar.' } },
+  { key: 'gloves', label: 'Gloves', soon: { img: '/images/studio-jacket-men-06-cuff.jpg', text: 'Sheer mesh gloves for hands that stay out of the sleeves.' } },
+  { key: 'masks', label: 'Face Masks', soon: { img: '/images/studio-full-set-women-05-hood.jpg', text: 'A mesh face cover for the worst black-fly days.' } },
   { key: 'dogs', label: 'Dog Suit', soon: { img: '/images/tick-kit-hero.jpg', text: 'A mesh suit that keeps ticks off your dog on the trail.' } },
 ];
 
 // Doelgroepen voor collectie en categoriekaarten.
 export const AUDIENCES = [
-  { key: 'men', label: 'Men', ids: ['ba-combo-men', 'ba-jacket-men', 'ba-pants-men'], img: '/images/MAle _ Black Mesh _ Fly fishing.png' },
-  { key: 'women', label: 'Women', ids: ['ba-combo-women', 'ba-jacket-women', 'ba-pants-women'], img: '/images/Female _ White mesh _ Forest solo.png' },
-  { key: 'kids', label: 'Kids', ids: ['ba-kids-set'], img: '/images/Family .png' },
-  { key: 'sets', label: 'Bundles', ids: ['ba-combo-men', 'ba-combo-women', 'ba-kids-set'], img: '/images/2 guys black and white _ white and black mesh_ hiking.png' },
+  { key: 'men', label: 'Men', ids: ['ba-combo-men', 'ba-jacket-men', 'ba-pants-men'], img: '/images/tile-men.jpg' },
+  { key: 'women', label: 'Women', ids: ['ba-combo-women', 'ba-jacket-women', 'ba-pants-women'], img: '/images/tile-women.jpg' },
+  { key: 'kids', label: 'Kids', ids: ['ba-kids-set'], img: '/images/tile-kids.jpg' },
+  { key: 'sets', label: 'Bundles', ids: ['ba-combo-men', 'ba-combo-women', 'ba-kids-set'], img: '/images/tile-bundles.jpg' },
 ];
 
 

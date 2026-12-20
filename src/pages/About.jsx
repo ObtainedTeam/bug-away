@@ -145,7 +145,7 @@ export default function About() {
             }}
           >
             <img
-              src="/images/2 guys black and white _ white and black mesh_ hiking.png"
+              src="/images/duo-hike.jpg"
               alt="Outdoor adventure with Bug Away"
               style={{ width: "100%", height: "100%", objectFit: "cover" }}
             />
@@ -250,13 +250,13 @@ export default function About() {
       >
         {[
           {
-            src: "/images/Male _ black mesh _ bino's hunting.png",
-            alt: "Outdoor hunting",
+            src: "/images/outdoor-full-set-men-01-hero.jpg",
+            alt: "Fly fishing in a Bug Away set",
           },
-          { src: "/images/Family .png", alt: "Family outdoors" },
+          { src: "/images/family-01-trail.jpg", alt: "Family on a forest trail" },
           {
-            src: "/images/Female _ White mesh _ Forest solo.png",
-            alt: "Solo forest walk",
+            src: "/images/outdoor-full-set-women-00-card.jpg",
+            alt: "Walk along the forest edge",
           },
         ].map(({ src, alt }) => (
           <div
@@ -296,7 +296,7 @@ export default function About() {
             }}
           >
             <img
-              src="/images/Buddies camping together.png"
+              src="/images/scene-couple-camp.jpg"
               alt="Bug Away lifestyle"
               style={{ width: "100%", height: "100%", objectFit: "cover" }}
             />

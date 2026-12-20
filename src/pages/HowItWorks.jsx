@@ -3,16 +3,16 @@ import { pic } from '../img';
 import { c, useIsMobile, BTN, H2, LBL } from "../theme";
 
 const STEPS = [
-  { num: "01", title: "Wear it as a base layer", desc: "Simply put on the Bug Away mesh suit underneath your regular clothes. It weighs less than 80g for the full set — you'll barely notice it's there." },
+  { num: "01", title: "Wear it as a base layer", desc: "Simply put on the Bug Away mesh suit underneath your regular clothes. It weighs about 200g for the full set — you'll barely notice it's there." },
   { num: "02", title: "Ultra-fine physical barrier", desc: "The No-See-Um-grade mesh has openings smaller than 0.6mm — fine enough to block ticks, mosquitoes and other insects while remaining fully breathable." },
   { num: "03", title: "Sealed at every entry point", desc: "The foot cover is sewn onto the pant leg at the ankle, closing the gap with mesh. No gap at the ankle, no elastic cuff — ticks have no entry point." },
   { num: "04", title: "Move freely all day", desc: "Bug Away is lightweight, breathable and moisture-wicking. Wear it hiking, gardening or camping — no heat buildup, no restrictions, no sprays needed." },
 ];
 
 const PROOF = [
-  { img: "/images/proof-mosquito.jpg", label: "Mosquito blocked by mesh" },
-  { img: "/images/proof-ticks.jpg", label: "Tick unable to penetrate" },
-  { img: "/images/proof-spider.jpg", label: "Spider stopped at surface" },
+  { img: "/images/macro-mosquito-wide.jpg", label: "Mosquito kept off the skin" },
+  { img: "/images/macro-tick-wide.jpg", label: "Tick stays on the outside" },
+  { img: "/images/macro-no-see-ums-wide.jpg", label: "No-see-ums stopped at the surface" },
 ];
 
 const FEATURES = [
@@ -20,7 +20,7 @@ const FEATURES = [
   { icon: "🌬️", title: "Fully breathable", desc: "Air circulates freely through the mesh. No sweating, no overheating." },
   { icon: "⚗️", title: "Zero chemicals", desc: "No permethrin, no DEET, no insecticide of any kind. Safe for kids, pets and the planet." },
   { icon: "🦶", title: "Integrated foot cover", desc: "The foot cover is sewn on at the ankle, so there is no opening and nothing to tuck into your socks." },
-  { icon: "🪶", title: "Ultra-lightweight", desc: "The full set (jacket + pants) weighs under 80g. Packs into its own pocket." },
+  { icon: "🪶", title: "Ultra-lightweight", desc: "The full set (jacket + pants) weighs about 200g. Packs into its own pocket." },
   { icon: "♻️", title: "Eco-responsible", desc: "No chemical pollution, reusable for years. Better for you and the environment." },
 ];
 
@@ -30,7 +30,7 @@ export default function HowItWorks() {
     <div>
       <section style={{
         position: "relative", minHeight: isMobile ? 280 : 360,
-        backgroundImage: `linear-gradient(to right, rgba(30,50,40,.75) 60%, rgba(30,50,40,.35) 100%), url("/images/Male _ black mesh _ bino's hunting.png")`,
+        backgroundImage: `linear-gradient(to right, rgba(30,50,40,.75) 60%, rgba(30,50,40,.35) 100%), url("/images/scene-man-river.jpg")`,
         backgroundPosition: isMobile ? "center" : "center 25%",
         backgroundSize: "cover",
         backgroundRepeat: "no-repeat",
@@ -111,9 +111,9 @@ export default function HowItWorks() {
 
       <section style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "1fr 1fr 1fr", gap: 0 }}>
         {[
-          { src: "/images/MAle _ Black Mesh _ Fly fishing.png", alt: "Fly fishing in Bug Away" },
-          { src: "/images/Female _ White mesh _ Forest solo.png", alt: "Solo forest walk" },
-          { src: "/images/Couple _ camping.png", alt: "Couple camping" },
+          { src: "/images/outdoor-full-set-men-01-hero.jpg", alt: "Fly fishing in Bug Away" },
+          { src: "/images/outdoor-full-set-women-00-card.jpg", alt: "Walk along the forest edge" },
+          { src: "/images/duo-camp.jpg", alt: "Couple setting up camp" },
         ].map(({ src, alt }) => (
           <div key={alt} style={{ height: isMobile ? 200 : 320, overflow: "hidden" }}>
             <img {...pic(src, "(max-width: 767px) 50vw, 300px")} alt={alt} style={{ width: "100%", height: "100%", objectFit: "cover" }} />

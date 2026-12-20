@@ -10,7 +10,7 @@ const FAQS = [
   },
   {
     q: "Is it comfortable to wear underneath regular clothes?",
-    a: "Yes — Bug Away is designed as a base layer. The full set weighs under 80g and is made from breathable, moisture-wicking nylon mesh. Most wearers say they forget they have it on within minutes."
+    a: "Yes — Bug Away is designed as a base layer. The full set weighs about 200g and is made from breathable, moisture-wicking nylon mesh. Most wearers say they forget they have it on within minutes."
   },
   {
     q: "What about the foot? Does the pants leg stay closed?",

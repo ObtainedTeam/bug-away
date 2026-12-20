@@ -21,7 +21,7 @@ export const activities = [
     metaTitle: "Tick Protection for Gardening | Chemical-Free Garden Clothing",
     metaDescription:
       "Ticks live in your hedge, your lawn edge and your leaf litter. Bug Away mesh stops them without spraying insecticide near your soil, your food or your pets.",
-    hero: "/images/jacket-women-lifestyle-gardening.jpg",
+    hero: "/images/outdoor-full-set-women-12-tomato.jpg",
     heroAlt: "Woman gardening in Bug Away mesh jacket",
 
     stat: { value: "75%", label: "of tick bites happen within 500 metres of home" },
@@ -65,9 +65,9 @@ export const activities = [
 
     productIds: ["ba-jacket-women", "ba-pants-women", "ba-combo-women", "ba-combo-men"],
     gallery: [
-      { src: "/images/jacket-women-lifestyle-gardening-closeup.jpg", alt: "Close-up of Bug Away mesh while gardening" },
-      { src: "/images/pants-detail-feet-grass.jpg", alt: "Bug Away pants with integrated foot cover in grass" },
-      { src: "/images/proof-ticks.jpg", alt: "Tick unable to pass through no-see-um-grade mesh" },
+      { src: "/images/outdoor-jacket-women-00-card.jpg", alt: "Woman at raised garden beds in a Bug Away mesh jacket" },
+      { src: "/images/outdoor-pants-women-01-hero.jpg", alt: "Bug Away mesh pants running into garden shoes between flower borders" },
+      { src: "/images/macro-tick.jpg", alt: "A lone star tick on the outside of no-see-um-grade mesh" },
     ],
   },
 
@@ -81,7 +81,7 @@ export const activities = [
     metaTitle: "Tick Protection for Hiking | Breathable Chemical-Free Hiking Gear",
     metaDescription:
       "Ticks wait at trail edge height and grab what passes. Bug Away mesh blocks them physically, breathes on the climb, and never washes out.",
-    hero: "/images/2 guys  _ white and black mesh_ hiking.png",
+    hero: "/images/duo-hike.jpg",
     heroAlt: "Two hikers on a forest trail in Bug Away mesh",
 
     stat: { value: "0.6mm", label: "mesh openings, finer than a no-see-um" },
@@ -125,9 +125,9 @@ export const activities = [
 
     productIds: ["ba-jacket-men", "ba-pants-men", "ba-combo-men", "ba-combo-women"],
     gallery: [
-      { src: "/images/Men and female hiking on mountain.png", alt: "Hikers on a mountain trail in Bug Away mesh" },
-      { src: "/images/Female _ White mesh _ Forest solo.png", alt: "Hiker in white Bug Away mesh in forest" },
-      { src: "/images/detail-zipper.jpg", alt: "Close-up of Bug Away jacket zip and mesh" },
+      { src: "/images/outdoor-full-set-women-11-view.jpg", alt: "Hiker at a mountain viewpoint in a white Bug Away set" },
+      { src: "/images/outdoor-full-set-men-00-card.jpg", alt: "Hiker on a forest trail in a white Bug Away set" },
+      { src: "/images/scene-mesh-detail.jpg", alt: "Close-up of the Bug Away jacket zip and mesh" },
     ],
   },
 
@@ -141,7 +141,7 @@ export const activities = [
     metaTitle: "Insect Protection for Fishing | Chemical-Free Mesh for Anglers",
     metaDescription:
       "Mosquitoes, black flies and no-see-ums own the waterline at dusk. Bug Away mesh blocks them without DEET on your hands, your line or your flies.",
-    hero: "/images/2 males _ Black MEesh _ Fly fishing.png",
+    hero: "/images/duo-fish.jpg",
     heroAlt: "Two anglers fly fishing in Bug Away black mesh",
 
     stat: { value: "0", label: "drops of DEET anywhere near your hands or your line" },
@@ -185,9 +185,9 @@ export const activities = [
 
     productIds: ["ba-jacket-men", "ba-pants-men", "ba-combo-men", "ba-jacket-women"],
     gallery: [
-      { src: "/images/Male _ Black mesh _ fish in hand.png", alt: "Angler holding a fish, wearing Bug Away mesh" },
-      { src: "/images/MAle _ Black Mesh _ Fly fishing.png", alt: "Fly fisherman in Bug Away black mesh" },
-      { src: "/images/proof-mosquito.jpg", alt: "Mosquito unable to pass through Bug Away mesh" },
+      { src: "/images/outdoor-full-set-men-01-hero.jpg", alt: "Fly fisherman casting from a river bank in a white Bug Away set" },
+      { src: "/images/outdoor-jacket-men-00-card.jpg", alt: "Angler on a dock in a Bug Away mesh jacket" },
+      { src: "/images/macro-mosquito.jpg", alt: "A mosquito on the outside of Bug Away mesh, away from the skin" },
     ],
   },
 
@@ -201,7 +201,7 @@ export const activities = [
     metaTitle: "Tick Protection for Kids & Families | Chemical-Free Outdoor Clothing",
     metaDescription:
       "Kids play at tick height and cannot check themselves. Bug Away mesh protects them physically, with no insecticide on a child's skin or clothing.",
-    hero: "/images/Family .png",
+    hero: "/images/family-01-trail.jpg",
     heroAlt: "Family outdoors in Bug Away mesh clothing",
 
     stat: { value: "2", label: "hours: shower within that window and unattached ticks wash off" },
@@ -245,9 +245,9 @@ export const activities = [
 
     productIds: ["ba-kids-set", "ba-combo-women", "ba-combo-men", "ba-jacket-men"],
     gallery: [
-      { src: "/images/kids-lifestyle-forest-playing.jpg", alt: "Children playing in a forest in Bug Away kids sets" },
-      { src: "/images/kids-lifestyle-jumping-stream.jpg", alt: "Kids jumping a stream in Bug Away mesh" },
-      { src: "/images/combo-lifestyle-group-campfire-green.jpg", alt: "Family around a campfire in Bug Away mesh" },
+      { src: "/images/outdoor-kids-set-01-hero-trail.jpg", alt: "Two children on a forest trail in Bug Away kids sets" },
+      { src: "/images/outdoor-kids-set-11-dock.jpg", alt: "Two children on a lake dock in Bug Away kids sets" },
+      { src: "/images/family-02-lake.jpg", alt: "Family at a lake shore in Bug Away mesh sets" },
     ],
   },
 
@@ -261,10 +261,10 @@ export const activities = [
     metaTitle: "Tick & Mosquito Protection for Camping | Chemical-Free Bug Clothing",
     metaDescription:
       "Campsites put you in grass and near water at dusk. Bug Away mesh keeps ticks, mosquitoes and black flies off without spraying insecticide near your food or tent.",
-    hero: "/images/Couple _ camping.png",
+    hero: "/images/duo-camp.jpg",
     heroAlt: "Couple at a campsite wearing Bug Away mesh",
 
-    stat: { value: "< 80g", label: "for a full set that packs into its own pocket" },
+    stat: { value: "200g", label: "for a full set that packs into its own pocket" },
 
     problems: [
       {
@@ -292,7 +292,7 @@ export const activities = [
       },
       {
         title: "Packs small",
-        body: "The full set weighs under 80 grams and packs into the jacket pocket, so it fits in any pack next to the headlamp.",
+        body: "The full set weighs about 200 grams and packs into the jacket pocket, so it fits in any pack next to the headlamp.",
       },
     ],
 
@@ -305,8 +305,8 @@ export const activities = [
 
     productIds: ["ba-combo-men", "ba-combo-women", "ba-kids-set", "ba-storage-pouch"],
     gallery: [
-      { src: "/images/Buddies camping together.png", alt: "Friends at a campsite in Bug Away mesh" },
-      { src: "/images/combo-lifestyle-couple-forest-white.jpg", alt: "Couple walking through the forest in white Bug Away sets" },
+      { src: "/images/outdoor-full-set-women-01-hero.jpg", alt: "Camper with a mug beside her tent in a white Bug Away set" },
+      { src: "/images/outdoor-full-set-men-11-tent.jpg", alt: "Camper pitching a tent in a white Bug Away set" },
       { src: "/images/storage-pouch-camp.jpg", alt: "Bug Away storage pouch at camp" },
     ],
   },
@@ -321,7 +321,7 @@ export const activities = [
     metaTitle: "Insect Protection for Travel | Packable Chemical-Free Bug Clothing",
     metaDescription:
       "Traveling through tick or mosquito country? Bug Away mesh packs small, needs no chemicals and keeps biting insects off your skin wherever you go.",
-    hero: "/images/Men and female hiking on mountain.png",
+    hero: "/images/duo-travel.jpg",
     heroAlt: "Two travelers hiking in Bug Away mesh",
 
     stat: { value: "0", label: "liquids to declare: no sprays, no DEET" },
@@ -348,7 +348,7 @@ export const activities = [
       },
       {
         title: "Fits in a daypack",
-        body: "A full set weighs under 80 grams and packs into its own jacket pocket. No liquids, nothing to declare, nothing to run out of.",
+        body: "A full set weighs about 200 grams and packs into its own jacket pocket. No liquids, nothing to declare, nothing to run out of.",
       },
       {
         title: "For the whole family",
@@ -365,7 +365,7 @@ export const activities = [
 
     productIds: ["ba-combo-women", "ba-combo-men", "ba-tick-kit", "ba-storage-pouch"],
     gallery: [
-      { src: "/images/Female _ White mesh _ mountain solo.png", alt: "Traveler in white Bug Away mesh in the mountains" },
+      { src: "/images/scene-woman-meadow.jpg", alt: "Traveler in a white Bug Away set in a mountain meadow" },
       { src: "/images/storage-pouch-trail.jpg", alt: "Bug Away pouch on a backpack" },
       { src: "/images/tick-kit-uses.jpg", alt: "Tick removal kit" },
     ],

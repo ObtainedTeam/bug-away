@@ -204,7 +204,7 @@ export default function WhyChooseUs() {
               See how it works
             </Link>
           </div>
-          <img {...pic("/images/proof-ticks.jpg", "(max-width: 767px) 100vw, 600px")} alt="A tick on Bug Away mesh, unable to pass through the weave" loading="lazy" />
+          <img {...pic("/images/macro-tick-wide.jpg", "(max-width: 767px) 100vw, 600px")} alt="A lone star tick on the outside of Bug Away mesh" loading="lazy" />
         </div>
       </section>
 
